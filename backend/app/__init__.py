@@ -1,0 +1,1 @@
+"""Mingle AI backend application."""
