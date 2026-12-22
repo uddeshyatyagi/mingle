@@ -63,7 +63,7 @@ sudo apt install -y tesseract-ocr
 From the repository root:
 
 ```bash
-git clone <repository-url> mingle
+git clone https://github.com/uddeshyatyagi/mingle.git mingle
 cd mingle
 
 cp backend/.env.example backend/.env
